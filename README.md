@@ -12,6 +12,7 @@ Curated, sanitized, import-ready **n8n workflow blueprints** maintained by [Zesr
 | [`workflows/assistant-and-comms/`](./workflows/assistant-and-comms) | Telegram multimodal agents and human-in-the-loop email responders |
 | [`workflows/document-and-data-ops/`](./workflows/document-and-data-ops) | Natural-language SQL querying and database operations |
 | [`workflows/security-and-triage/`](./workflows/security-and-triage) | Phishing and suspicious email threat triage pipelines |
+| [`workflows/devops-and-ci/`](./workflows/devops-and-ci) | Automated n8n GitOps backups and CI/CD engineering workflows |
 | [`scripts/`](./scripts) | Deterministic JSON sanitizer and pre-commit verification (`sanitize-workflow.mjs`) |
 
 ---
@@ -22,10 +23,12 @@ Curated, sanitized, import-ready **n8n workflow blueprints** maintained by [Zesr
 |---|---|---|---|
 | **Hugging Face Daily Papers to Notion** | AI Research & RAG | Schedule Trigger, HTTP Request, HTML Parser, OpenAI, Notion | [`hf-paper-digest-to-notion.json`](./workflows/ai-research-and-rag/hf-paper-digest-to-notion.json) |
 | **Notion to Supabase Vector Store RAG** | AI Research & RAG | Notion Trigger, Token Splitter, OpenAI Embeddings, Supabase Vector Store | [`notion-supabase-vector-rag.json`](./workflows/ai-research-and-rag/notion-supabase-vector-rag.json) |
+| **Context-Aware Chunking RAG (Drive to Pinecone via OpenRouter & Gemini)** | AI Research & RAG | Manual Trigger, Google Drive, Extract From File, OpenRouter Chat, LangChain Agent, Gemini Embeddings, Pinecone Vector Store | [`context-aware-rag-pinecone-gemini.json`](./workflows/ai-research-and-rag/context-aware-rag-pinecone-gemini.json) |
 | **PostgreSQL Natural Language SQL Agent** | Document & Data Ops | Chat Trigger, LangChain Agent, OpenAI Chat, Postgres Tool, Window Memory | [`postgres-natural-language-agent.json`](./workflows/document-and-data-ops/postgres-natural-language-agent.json) |
 | **Human-in-the-Loop Gmail RAG Autoresponder** | Assistant & Comms | IMAP Trigger, Qdrant Vector Store, Summarization Chain, Gmail Approval | [`hitl-gmail-triage-responder.json`](./workflows/assistant-and-comms/hitl-gmail-triage-responder.json) |
 | **Telegram Multimodal AI Agent** | Assistant & Comms | Telegram Trigger, Text Classifier, OpenAI (Text/Audio/Image), Switch Router | [`telegram-multimodal-agent.json`](./workflows/assistant-and-comms/telegram-multimodal-agent.json) |
 | **Suspicious Email Threat Analyzer** | Security & Triage | Gmail / Outlook Trigger, HTTP Request, Code IOC Parser, OpenAI, Jira | [`suspicious-email-analyzer.json`](./workflows/security-and-triage/suspicious-email-analyzer.json) |
+| **Scheduled n8n Workflows Backup to GitHub** | DevOps & CI/CD | Schedule Trigger, Execute Workflow Trigger, n8n API, Code Diff Checker, GitHub, Slack | [`n8n-workflows-backup-to-github.json`](./workflows/devops-and-ci/n8n-workflows-backup-to-github.json) |
 
 ---
 
