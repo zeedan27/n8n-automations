@@ -25,10 +25,12 @@ Curated, sanitized, import-ready **n8n workflow blueprints** maintained by [Zesr
 | **Notion to Supabase Vector Store RAG** | AI Research & RAG | Notion Trigger, Token Splitter, OpenAI Embeddings, Supabase Vector Store | [`notion-supabase-vector-rag.json`](./workflows/ai-research-and-rag/notion-supabase-vector-rag.json) |
 | **Context-Aware Chunking RAG (Drive to Pinecone via OpenRouter & Gemini)** | AI Research & RAG | Manual Trigger, Google Drive, Extract From File, OpenRouter Chat, LangChain Agent, Gemini Embeddings, Pinecone Vector Store | [`context-aware-rag-pinecone-gemini.json`](./workflows/ai-research-and-rag/context-aware-rag-pinecone-gemini.json) |
 | **PostgreSQL Natural Language SQL Agent** | Document & Data Ops | Chat Trigger, LangChain Agent, OpenAI Chat, Postgres Tool, Window Memory | [`postgres-natural-language-agent.json`](./workflows/document-and-data-ops/postgres-natural-language-agent.json) |
+| **Schema-Only MySQL AI Query Generator** | Document & Data Ops | Chat Trigger, Manual Trigger, MySQL, Read/Write File, LangChain Agent, OpenAI Chat, Window Memory | [`schema-only-mysql-ai-query-generator.json`](./workflows/document-and-data-ops/schema-only-mysql-ai-query-generator.json) |
 | **Human-in-the-Loop Gmail RAG Autoresponder** | Assistant & Comms | IMAP Trigger, Qdrant Vector Store, Summarization Chain, Gmail Approval | [`hitl-gmail-triage-responder.json`](./workflows/assistant-and-comms/hitl-gmail-triage-responder.json) |
 | **Telegram Multimodal AI Agent** | Assistant & Comms | Telegram Trigger, Text Classifier, OpenAI (Text/Audio/Image), Switch Router | [`telegram-multimodal-agent.json`](./workflows/assistant-and-comms/telegram-multimodal-agent.json) |
 | **Suspicious Email Threat Analyzer** | Security & Triage | Gmail / Outlook Trigger, HTTP Request, Code IOC Parser, OpenAI, Jira | [`suspicious-email-analyzer.json`](./workflows/security-and-triage/suspicious-email-analyzer.json) |
 | **Scheduled n8n Workflows Backup to GitHub** | DevOps & CI/CD | Schedule Trigger, Execute Workflow Trigger, n8n API, Code Diff Checker, GitHub, Slack | [`n8n-workflows-backup-to-github.json`](./workflows/devops-and-ci/n8n-workflows-backup-to-github.json) |
+| **GitLab Merge Request Automated AI Code Review** | DevOps & CI/CD | Webhook Trigger, HTTP Request (GitLab API), Code Diff Parser, Split Out, OpenAI Chat, Basic LLM Chain | [`gitlab-mr-ai-code-review.json`](./workflows/devops-and-ci/gitlab-mr-ai-code-review.json) |
 
 ---
 
