@@ -1,3 +1,5 @@
+![n8n Automations](./assets/banner.png)
+
 # n8n Automations (`@zeedan27`)
 
 Curated, sanitized, import-ready **n8n workflow blueprints** maintained by [Zesrab Tanjeel Khan](https://github.com/zeedan27) ([zesrab.pages.dev](https://zesrab.pages.dev)). Every JSON workflow in this repository is scrubbed of `instanceId`, `webhookId`, `pinData`, credential IDs, and secret tokens before commit.
