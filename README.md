@@ -38,11 +38,13 @@ Curated, sanitized, import-ready **n8n workflow blueprints** maintained by [Zesr
 | **Human-in-the-Loop Gmail RAG Autoresponder** | Assistant & Comms | IMAP Trigger, Qdrant Vector Store, Summarization Chain, Gmail Approval | [`hitl-gmail-triage-responder.json`](./workflows/assistant-and-comms/hitl-gmail-triage-responder.json) |
 | **Telegram Multimodal AI Agent** | Assistant & Comms | Telegram Trigger, Text Classifier, OpenAI (Text/Audio/Image), Switch Router | [`telegram-multimodal-agent.json`](./workflows/assistant-and-comms/telegram-multimodal-agent.json) |
 | **Suspicious Email Threat Analyzer** | Security & Triage | Gmail / Outlook Trigger, HTTP Request, Code IOC Parser, OpenAI, Jira | [`suspicious-email-analyzer.json`](./workflows/security-and-triage/suspicious-email-analyzer.json) |
+| **SIEM Alert Enrichment with MITRE ATT&CK, Qdrant & Zendesk** | Security & Triage | Chat Trigger, Manual Trigger, Google Drive, Extract From File, Token Splitter, OpenAI Embeddings, Qdrant Vector Store, LangChain Agent, Window Memory, Structured Output Parser, Zendesk | [`siem-mitre-attack-qdrant-enrichment.json`](./workflows/security-and-triage/siem-mitre-attack-qdrant-enrichment.json) |
 | **Scheduled n8n Workflows Backup to GitHub** | DevOps & CI/CD | Schedule Trigger, Execute Workflow Trigger, n8n API, Code Diff Checker, GitHub, Slack | [`n8n-workflows-backup-to-github.json`](./workflows/devops-and-ci/n8n-workflows-backup-to-github.json) |
 | **GitLab Merge Request Automated AI Code Review** | DevOps & CI/CD | Webhook Trigger, HTTP Request (GitLab API), Code Diff Parser, Split Out, OpenAI Chat, Basic LLM Chain | [`gitlab-mr-ai-code-review.json`](./workflows/devops-and-ci/gitlab-mr-ai-code-review.json) |
 | **Visual Regression Testing with Apify and Gemini Vision** | DevOps & CI/CD | Schedule Trigger, HTTP Request (Apify), Google Drive, Gemini Vision, Structured Output Parser, Google Sheets, Linear | [`visual-regression-testing-apify-gemini.json`](./workflows/devops-and-ci/visual-regression-testing-apify-gemini.json) |
 | **Linear Bug Auto-Triage and Team Router** | DevOps & CI/CD | Linear Trigger, Filter, Linear, HTTP Request, OpenAI, Slack | [`linear-bug-triage-team-router.json`](./workflows/devops-and-ci/linear-bug-triage-team-router.json) |
 | **Global n8n Error Handler Auto-Attacher** | DevOps & CI/CD | Error Trigger, Schedule Trigger, n8n API, Code, If, Gmail | [`default-error-handler-auto-attacher.json`](./workflows/devops-and-ci/default-error-handler-auto-attacher.json) |
+| **Multi-Repo GitHub Webhook Monitor** | DevOps & CI/CD | Manual Trigger, Webhook Trigger, Split Out, HTTP Request, Set, Slack, Telegram | [`multi-repo-github-webhook-monitor.json`](./workflows/devops-and-ci/multi-repo-github-webhook-monitor.json) |
 
 ---
 
